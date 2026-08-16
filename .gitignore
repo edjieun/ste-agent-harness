@@ -1,0 +1,7 @@
+USER.md
+members/<github-username>.md
+_incoming/
+Memory/
+chunks/
+.env
+*.env
